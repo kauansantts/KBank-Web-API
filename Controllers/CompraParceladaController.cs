@@ -56,7 +56,7 @@ namespace KBank_Web_API.Controllers
             }
         }
 
-        [HttpGet("/Compras-parceladas")]
+        [HttpGet("Compras-parceladas")]
         public async Task<ActionResult<IEnumerable<CompraParceladaResponseDTO>>> GetCompras()
         {
             var usuarioId = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;

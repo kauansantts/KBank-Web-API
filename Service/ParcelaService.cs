@@ -12,7 +12,7 @@ namespace KBank_Web_API.Service
         private readonly ITransacaoRepository _transacaoRepo;
         private readonly UserManager<ApplicationUser> _userManager;
 
-        public ParcelaService(IParcelaRepository parcelaRepo, ICompraParceladaRepository compraParceladaRepo, ITransacaoRepository transacaoRepo, UserManager<ApplicationUser> userManager)
+        public ParcelaService(IParcelaRepository parcelaRepo, ITransacaoRepository transacaoRepo, UserManager<ApplicationUser> userManager)
         {
             _parcelaRepo = parcelaRepo;
             _transacaoRepo = transacaoRepo;
