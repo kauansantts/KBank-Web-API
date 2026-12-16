@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../KBank.Tests/KBank.Tests.csproj" />
+  <Project Path="KBank-Web API.csproj" />
+</Solution>

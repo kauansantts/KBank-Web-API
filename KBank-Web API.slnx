@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="../KBank.Tests/KBank.Tests.csproj" Id="d58223e6-7592-4e2c-b4d3-2a8f1e767b7a" />
-  <Project Path="KBank-Web API.csproj" />
-</Solution>
